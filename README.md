@@ -1,6 +1,6 @@
 # hi there!
 you can find whatever the hell im up to around here
-<br></br>
+<br>
 > [!WARNING]
 > i am not a cat!
 
